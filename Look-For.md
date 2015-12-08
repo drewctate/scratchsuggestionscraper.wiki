@@ -1,6 +1,6 @@
 Things the scraper should look for:
 1.  Audio and video binaries hosted on-site
-2.  Links to music and video-hosting/selling sites
+2.      Links to music and video-hosting/selling sites
     a.  soundcloud
     b.  bandcamp
     c.  itunes
